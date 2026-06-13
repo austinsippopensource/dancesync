@@ -1,5 +1,11 @@
 # dancesync — CLAUDE.md
 
+## GitHub
+
+- Remote: `https://austinsippopensource@github.com/austinsippopensource/dancesync`
+- Account: `austinsippopensource` (OSS account — not the personal one)
+- Auth: macOS Keychain (no PAT file; git picks it up automatically)
+
 ## What this is
 
 **dancesync** is a CLI tool that analyzes dance routine videos. Film the same routine 2+ times, feed the videos in, and it finds *patterns* — moments where a dancer is consistently early/late vs the group or the music, or holds a measurably different pose shape — then cuts short clips of each problem spot so the team knows exactly what to drill.
