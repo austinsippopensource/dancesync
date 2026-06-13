@@ -1,0 +1,31 @@
+# virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# output
+dancesync_results/
+results/
+*.mp4
+*.wav
+
+# downloaded model (auto-fetched at runtime)
+*.task
+
+# macOS
+.DS_Store
+
+# editors
+.vscode/
+.idea/
+*.swp
